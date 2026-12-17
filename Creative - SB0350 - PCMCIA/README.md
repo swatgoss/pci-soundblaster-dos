@@ -5,6 +5,11 @@ EMU10K2 audio chip ?
 TODO and TEST with inspiration from :
 - https://www.vogons.org/viewtopic.php?t=58789
 
+# Projects
+https://github.com/zikolas/vsbpcmcia
+
+https://github.com/zikolas/aud2go
+
 # Reviews
 http://www.notebookreview.com/notebookreview/creative-sound-blaster-audigy-2-zs-notebook-sound-card-review/
 
